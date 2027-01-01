@@ -44,5 +44,23 @@
     "@directus/extensions-sdk": "12.0.0",
     "typescript": "^5.5.4",
     "vue": "^3.4.37"
+  },
+  "overrides": {
+    "axios": "1.15.2",
+    "browserslist": "4.28.7",
+    "cross-spawn": "7.1.1",
+    "form-data": "4.0.4",
+    "joi": "17.13.9",
+    "lodash": "4.18.0",
+    "minimatch": "5.1.8",
+    "postcss": "8.5.18",
+    "rollup-plugin-styles": {
+      "@rollup/pluginutils": {
+        "picomatch": "2.3.2"
+      }
+    },
+    "source-map-js": "1.2.2",
+    "svgo": "2.8.3",
+    "vite": "4.5.10"
   }
 }
